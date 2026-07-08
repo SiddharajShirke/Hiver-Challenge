@@ -12,6 +12,7 @@ secrets/
 .ai-stack.json
 DESIGN.md
 PLAN.md
+graphify-out/
 
 # ── Python ────────────────────────────────────────────────────
 __pycache__/
