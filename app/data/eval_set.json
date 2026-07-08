@@ -1,0 +1,86 @@
+[
+  {
+    "thread_id": "eval-001",
+    "email_body": "Hello, I have been a customer for two years and I noticed an unexpected charge of $49.99 on my last invoice. I don't recognize this charge and would like it explained and removed if it's an error.",
+    "ground_truth_reply": "Hi,\n\nThank you for being a loyal customer and for bringing this to our attention. I understand how concerning unexpected charges can be.\n\nI have flagged this for our billing team who will review the charge of $49.99 on your last invoice and identify its source. You will receive a detailed explanation within 2 business days, and if the charge is determined to be an error, it will be reversed promptly.\n\nWe appreciate your continued trust in us and apologise for any confusion this may have caused.\n\nBest regards,\nCustomer Support Team",
+    "category": "billing",
+    "tone_expected": "reassuring"
+  },
+  {
+    "thread_id": "eval-002",
+    "email_body": "I signed up for the annual plan but I think I was charged for the monthly plan instead. The amount taken was $15 not the $120 annual price I expected.",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out. I can see why this discrepancy would be concerning, and I want to help clarify it for you.\n\nIt's possible you may have been enrolled in the monthly plan if the annual plan selection was not confirmed at checkout. Our billing team will review your account to verify the plan type and the amount charged.\n\nIf an error occurred and you intended the annual plan, the difference will be adjusted accordingly. Please allow up to 3 business days for a full review and we will follow up with you directly.\n\nWe apologise for the confusion and appreciate your patience.\n\nBest regards,\nCustomer Support Team",
+    "category": "billing",
+    "tone_expected": "professional"
+  },
+  {
+    "thread_id": "eval-003",
+    "email_body": "My account was hacked and someone changed my email address. I can no longer access my account. Please help me recover it urgently.",
+    "ground_truth_reply": "Hi,\n\nThank you for contacting us immediately — I understand this is extremely urgent and stressful, and we are here to help you regain access to your account securely.\n\nTo protect your account and verify your identity, our security team will need to confirm a few details. Please reply with your full name, the original email address associated with the account, and any recent order or account activity you can recall.\n\nOnce we verify your identity, we will immediately secure your account and restore your access. We take account security very seriously and will prioritise your case.\n\nBest regards,\nSecurity & Support Team",
+    "category": "support",
+    "tone_expected": "urgent and empathetic"
+  },
+  {
+    "thread_id": "eval-004",
+    "email_body": "I have been trying to download my invoice for the past week but the download button on your portal just shows a spinning wheel and nothing happens. I need the invoice for my company's accounts.",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out, and I apologise for the trouble you're experiencing with the invoice download.\n\nA spinning loader that doesn't resolve is often related to a browser cache issue or a temporary portal glitch. Could you please try the following steps:\n1. Clear your browser cache and cookies, then retry.\n2. Try a different browser (Chrome, Firefox, or Edge).\n3. If the issue persists, please let us know your browser version and operating system.\n\nIf none of these steps work, our team can send the invoice directly to your email address as an alternative. Please confirm if you'd like us to do that.\n\nWe will get this sorted for you as quickly as possible.\n\nBest regards,\nCustomer Support Team",
+    "category": "support",
+    "tone_expected": "helpful"
+  },
+  {
+    "thread_id": "eval-005",
+    "email_body": "This is the third time I am emailing about the same issue. Your team keeps closing my ticket without resolving it. I am at my wit's end and feel completely ignored. I want this escalated to a manager.",
+    "ground_truth_reply": "Hi,\n\nThank you for writing to us again, and please accept my sincerest apologies for the repeated frustration you have experienced. Having your ticket closed without resolution — three times — is absolutely unacceptable and I completely understand how you feel.\n\nI am personally escalating this to our senior support management team right now. A manager will review the full history of your case and contact you directly within 1 business day with a concrete plan to resolve your issue.\n\nYou will not have to explain your situation again — we have the full history on file. We are committed to making this right.\n\nSincerely,\nCustomer Support Team",
+    "category": "complaint",
+    "tone_expected": "empathetic and accountable"
+  },
+  {
+    "thread_id": "eval-006",
+    "email_body": "I ordered a birthday gift for my daughter and it arrived 10 days late — after her birthday. The whole point of the gift was ruined. I want a refund.",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out, and I am truly sorry that your daughter's gift arrived after her birthday. I can only imagine how disappointing that must have been, and I sincerely apologise for this experience.\n\nA 10-day delay is well outside our expected delivery window, and you are absolutely right to request a refund. Our team will review your order details and process your refund request. Once reviewed, you will receive confirmation and the refund will be applied to your original payment method within 5-7 business days.\n\nAgain, I am very sorry this special occasion was affected. Thank you for letting us know so we can make it right.\n\nBest regards,\nCustomer Support Team",
+    "category": "refund",
+    "tone_expected": "empathetic"
+  },
+  {
+    "thread_id": "eval-007",
+    "email_body": "Hi, I'd like to know if your enterprise plan includes dedicated account management and SLA guarantees? We are a team of 200 and need reliable support.",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out and for considering our platform for your team of 200.\n\nOur Enterprise plan is designed for larger teams and typically includes enhanced support features. To give you an accurate and complete picture of what's included — including dedicated account management and SLA specifics — I'd like to connect you with our Enterprise Sales team who can tailor information to your organisation's needs.\n\nI will have someone from our enterprise team reach out to you within 1 business day. If you'd prefer to schedule a call at a specific time, please let me know your availability.\n\nThank you again for your interest, and we look forward to speaking with you.\n\nBest regards,\nCustomer Support Team",
+    "category": "inquiry",
+    "tone_expected": "professional"
+  },
+  {
+    "thread_id": "eval-008",
+    "email_body": "I cancelled my account 3 months ago but keep receiving marketing emails from you. I have unsubscribed multiple times and it keeps happening. Please stop immediately.",
+    "ground_truth_reply": "Hi,\n\nThank you for contacting us and I sincerely apologise for the continued marketing emails following your account cancellation and repeated unsubscribe requests.\n\nThis should not be happening, and I have escalated this to our email and data management team to investigate immediately why our unsubscribe mechanism has not taken effect for your address. Your email will be added to our global suppression list to ensure no further marketing communications are sent.\n\nYou have my assurance that this will be resolved. We apologise for the inconvenience and for not honouring your preference sooner.\n\nBest regards,\nCustomer Support Team",
+    "category": "complaint",
+    "tone_expected": "apologetic and action-oriented"
+  },
+  {
+    "thread_id": "eval-009",
+    "email_body": "We're a nonprofit organisation. Do you offer any discounted pricing for nonprofits? We love your product but our budget is very limited.",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out, and thank you for the important work your organisation does.\n\nWe do have a nonprofit programme and would love to explore how we can support your mission. To apply and confirm eligibility, I'd recommend reaching out to our dedicated nonprofit team who can review your organisation's details and provide available pricing options.\n\nPlease reply with your organisation's name and registered nonprofit status, and I will ensure your inquiry is directed to the right team promptly.\n\nThank you again for your interest — we look forward to potentially working together.\n\nBest regards,\nCustomer Support Team",
+    "category": "inquiry",
+    "tone_expected": "warm and helpful"
+  },
+  {
+    "thread_id": "eval-010",
+    "email_body": "I purchased the premium add-on last month, but I just found out the same feature is now included in the base plan for free. Can I get a credit for what I paid?",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out about this, and I completely understand your frustration. It can be very disappointing to discover a feature you paid for separately is now included in the base plan.\n\nOur billing team will review the timing of your add-on purchase relative to when the feature was included in the base plan. Depending on the overlap, a credit or partial credit may be applicable to your account.\n\nPlease allow 3-5 business days for the review. We will follow up directly with the outcome and any applicable credit details.\n\nWe appreciate your loyalty and thank you for your patience.\n\nBest regards,\nCustomer Support Team",
+    "category": "billing",
+    "tone_expected": "understanding"
+  },
+  {
+    "thread_id": "eval-011",
+    "email_body": "I've been waiting 6 weeks for a replacement part that your agent promised would arrive in 2 weeks. No one has updated me and I can't use my product. I am very unhappy.",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out, and I am deeply sorry for the extended wait and lack of communication. A 6-week wait against a 2-week commitment — with no updates — is a serious failure on our part, and your frustration is completely valid.\n\nI am treating this as an urgent case. Our fulfilment team will be contacted immediately to determine the status of your replacement part and provide a firm update. You will hear from us within 1 business day with a clear status and expected resolution.\n\nWe sincerely apologise for the impact this has had and are committed to resolving this for you as quickly as possible.\n\nBest regards,\nCustomer Support Team",
+    "category": "complaint",
+    "tone_expected": "accountable and urgent"
+  },
+  {
+    "thread_id": "eval-012",
+    "email_body": "I would like to downgrade my subscription from the Pro plan to the Basic plan at the end of my current billing cycle. Can you confirm how to do this and whether I will lose any data?",
+    "ground_truth_reply": "Hi,\n\nThank you for reaching out. Happy to help you with your plan change.\n\nTo downgrade from Pro to Basic at the end of your current billing cycle, you can typically manage this from your account settings under Subscription & Billing, or our support team can initiate the change on your behalf.\n\nRegarding your data: moving to a lower-tier plan may affect access to certain Pro-exclusive features, but your core account data and history should be retained. I recommend reviewing our plan comparison page for a detailed breakdown of feature differences, and if you have specific data you want to confirm is preserved, please let us know and we can check for you.\n\nThe downgrade will take effect at the end of your current cycle so you will not lose any remaining Pro access you have already paid for.\n\nBest regards,\nCustomer Support Team",
+    "category": "support",
+    "tone_expected": "informative"
+  }
+]

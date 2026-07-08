@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+pydantic-settings
+langgraph
+langchain-groq
+openai
+sentence-transformers
+rouge-score
+python-dotenv

@@ -1,0 +1,103 @@
+# ─────────────────────────────────────────────────────────────
+# AI Mail — Hiver Challenge .gitignore
+# ─────────────────────────────────────────────────────────────
+
+# ── Secrets & Environment ─────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+secrets/
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual Environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# ── Test & Coverage ───────────────────────────────────────────
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+*.xml
+
+# ── Model / Data Cache (large files, not for Git) ─────────────
+*.pt
+*.bin
+*.pkl
+*.h5
+*.safetensors
+models/
+model_cache/
+.cache/
+sentence_transformers_cache/
+
+# ── Output / Evaluation Reports ───────────────────────────────
+output/
+!output/.gitkeep
+
+# ── Node / Next.js ────────────────────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.turbo/
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# ── IDE & Editor ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# ── Temporary / Scratch ───────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+temp/
+tmp/
+scratch/
+
+# ── Jupyter Notebooks ─────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Docker ────────────────────────────────────────────────────
+*.log
+docker-compose.override.yml
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db

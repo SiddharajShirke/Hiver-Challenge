@@ -1,0 +1,122 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   globals.css — Ferrari-Style Design Tokens (Tailwind v4 @theme block)
+   All values sourced from DESIGN.md. No inline hex/px in components.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* ── Google Fonts: Inter as FerrariSans substitute (DESIGN.md §Known Gaps) ── */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+/* ── Tailwind v4 theme — every token maps to a CSS custom property ── */
+@theme {
+  /* ── Font Families ─────────────────────────────────────────────────────── */
+  --font-brand: "Inter", -apple-system, system-ui, sans-serif;
+
+  /* ── Colors: Brand & Accent ────────────────────────────────────────────── */
+  --color-primary:          #da291c;   /* Rosso Corsa */
+  --color-primary-active:   #b01e0a;   /* Press state */
+  --color-primary-hover:    #9d2211;   /* Hover (documented, not used per policy) */
+
+  /* ── Colors: Surface ───────────────────────────────────────────────────── */
+  --color-canvas:            #181818;  /* Near-black page floor */
+  --color-canvas-elevated:   #303030;  /* Cards & panels on dark */
+  --color-canvas-light:      #ffffff;  /* White editorial bands */
+  --color-surface-card:      #303030;  /* Driver cards, livery plates */
+  --color-surface-soft-light: #f7f7f7; /* Light editorial alternating band */
+  --color-surface-strong-light: #ebebeb; /* Light-canvas dividers, badges */
+
+  /* ── Colors: Hairlines ─────────────────────────────────────────────────── */
+  --color-hairline:          #303030;  /* 1px divider on dark */
+  --color-hairline-on-light: #d2d2d2;  /* 1px divider on light bands */
+  --color-hairline-soft:     #ebebeb;  /* Lighter divider */
+
+  /* ── Colors: Text ──────────────────────────────────────────────────────── */
+  --color-ink:               #ffffff;  /* Display + body emphasis on dark */
+  --color-body:              #969696;  /* Default running-text on dark */
+  --color-body-strong:       #ffffff;  /* Same as ink */
+  --color-body-on-light:     #181818;  /* Default text on light bands */
+  --color-muted:             #666666;  /* Sub-titles, captions on dark */
+  --color-muted-soft:        #8f8f8f;  /* Disabled link text */
+  --color-on-primary:        #ffffff;  /* White text on Rosso Corsa */
+
+  /* ── Colors: Semantic ──────────────────────────────────────────────────── */
+  --color-semantic-info:     #4c98b9;
+  --color-semantic-success:  #03904a;
+  --color-semantic-warning:  #f13a2c;
+
+  /* ── Spacing: 8px token ladder (base unit = 4px) ───────────────────────── */
+  --spacing-xxxs:   4px;
+  --spacing-xxs:    8px;
+  --spacing-xs:     16px;
+  --spacing-sm:     24px;
+  --spacing-md:     32px;
+  --spacing-lg:     48px;
+  --spacing-xl:     64px;
+  --spacing-xxl:    96px;
+  --spacing-super:  128px;
+
+  /* ── Border Radius ─────────────────────────────────────────────────────── */
+  --radius-none: 0px;     /* Every CTA, card, band — dominant */
+  --radius-xs:   2px;     /* Tight badges (rare) */
+  --radius-sm:   4px;     /* Form inputs */
+  --radius-md:   6px;     /* Compact cards (rare) */
+  --radius-lg:   8px;     /* Mobile-only collapse cards */
+  --radius-xl:   12px;    /* Modal/dialog corners (rare) */
+  --radius-full: 9999px;  /* Avatar plates, badge pills only */
+
+  /* ── Typography: Font Sizes ────────────────────────────────────────────── */
+  --text-display-mega: 80px;
+  --text-display-xl:   56px;
+  --text-display-lg:   36px;
+  --text-display-md:   26px;
+  --text-title-md:     18px;
+  --text-title-sm:     16px;
+  --text-body-md:      14px;
+  --text-body-sm:      13px;
+  --text-caption:      12px;
+  --text-caption-uc:   11px;
+  --text-button:       14px;
+  --text-nav-link:     13px;
+  --text-number:       80px;
+
+  /* ── Typography: Letter Spacing ────────────────────────────────────────── */
+  --tracking-display-mega: -1.6px;
+  --tracking-display-xl:   -1.12px;
+  --tracking-display-lg:   -0.36px;
+  --tracking-display-md:   0.195px;
+  --tracking-title-sm:     0.08px;
+  --tracking-caption-uc:   1.1px;
+  --tracking-button:       1.4px;
+  --tracking-nav:          0.65px;
+  --tracking-number:       -1.6px;
+}
+
+/* ── Base resets ──────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-brand);
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-size: var(--text-body-md);
+  line-height: 1.5;
+  font-weight: 400;
+  font-family: var(--font-brand);
+}
+
+/* ── Scrollbar styling ────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--color-canvas); }
+::-webkit-scrollbar-thumb { background: var(--color-canvas-elevated); }

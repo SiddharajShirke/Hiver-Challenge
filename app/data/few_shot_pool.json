@@ -1,0 +1,64 @@
+{
+  "examples": [
+    {
+      "id": "fs-billing-001",
+      "category": "billing",
+      "email_body": "Hi, I was charged twice for my subscription this month. My account number is ending in 4321. Can you please fix this and refund the extra charge?",
+      "reply": "Hi,\n\nThank you for reaching out and bringing this to our attention. I'm sorry to hear about the duplicate charge on your account.\n\nI have flagged this for our billing team and they will investigate the duplicate transaction right away. If a double charge is confirmed, a full refund of the duplicate amount will be processed back to your original payment method within 5-7 business days.\n\nYou will receive a confirmation email once the review is complete. If you have not heard back within 3 business days, please do not hesitate to follow up with us.\n\nWe apologise for the inconvenience and appreciate your patience.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-billing-002",
+      "category": "billing",
+      "email_body": "I cancelled my subscription last week but I see a charge on my credit card today. Why am I still being billed?",
+      "reply": "Hi,\n\nThank you for contacting us. I'm sorry for the confusion regarding the charge you see after your cancellation.\n\nCharges that appear after a cancellation are sometimes due to billing cycles — if the billing date falls before the cancellation is fully processed, one final charge may occur. Our team will review the exact timing of your cancellation and the charge.\n\nPlease allow 3-5 business days for our billing team to investigate. If the charge is determined to be in error, it will be reversed promptly.\n\nWe appreciate your patience and apologise for the inconvenience.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-support-001",
+      "category": "support",
+      "email_body": "I am unable to log in to my account. I tried resetting my password but the reset email never arrived. I have checked my spam folder too.",
+      "reply": "Hi,\n\nThank you for reaching out. I understand how frustrating it can be to not have access to your account, and I'm here to help.\n\nIf the password reset email has not arrived — even after checking your spam or junk folder — it is possible there is a delay with your email provider or the address on file may need to be verified.\n\nHere are a few steps to try:\n1. Wait 10 minutes and check again, as delivery can sometimes be delayed.\n2. Try adding our domain to your safe-senders list and request the reset email again.\n3. If none of the above works, please reply with the email address associated with your account and our support team will assist you directly.\n\nWe will get you back into your account as quickly as possible.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-support-002",
+      "category": "support",
+      "email_body": "Your app keeps crashing every time I try to open the reports section. I am using the latest version on iOS 17. This is very disruptive to my work.",
+      "reply": "Hi,\n\nThank you for letting us know, and I sincerely apologise for the disruption this has caused to your work.\n\nWe have logged a report of the crash occurring in the reports section on iOS 17 with the latest version of the app. Our engineering team will investigate this issue.\n\nIn the meantime, could you please try the following:\n1. Force-close the app and reopen it.\n2. Clear the app cache from your device settings and relaunch.\n3. If the issue persists, uninstall and reinstall the app.\n\nIf these steps do not resolve it, please reply and let us know — we may escalate this to our technical team for a deeper review. We will keep you updated on a fix.\n\nThank you for your patience.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-complaint-001",
+      "category": "complaint",
+      "email_body": "I am extremely disappointed with the service I received from your team. I waited 3 weeks for a response to my original query and the answer I got was completely unhelpful. I am considering switching to a competitor.",
+      "reply": "Hi,\n\nThank you for taking the time to share your feedback, and please accept my sincere apologies for the experience you've had.\n\nA 3-week wait for a response is not the standard of service we aim to provide, and I completely understand your frustration. The response you received should have been more helpful and timely.\n\nI am escalating your case to our senior support team to ensure it receives the attention it deserves. A member of our team will reach out to you within 2 business days with a thorough response to your original query.\n\nWe value your business and are committed to making this right for you. Thank you for giving us the opportunity to do so.\n\nSincerely,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-complaint-002",
+      "category": "complaint",
+      "email_body": "The product I received was damaged and looked nothing like the pictures on your website. The packaging was torn and one part was missing. This is unacceptable.",
+      "reply": "Hi,\n\nThank you for contacting us, and I'm truly sorry that your order arrived in such a condition. Receiving a damaged product that does not match our listing is absolutely not acceptable, and I completely understand your frustration.\n\nTo resolve this for you as quickly as possible, could you please reply with:\n1. A photo of the damaged item and packaging.\n2. Your order number.\n\nOnce we receive this, our team will review the case and work toward the most appropriate resolution — whether that is a replacement or a review of your order.\n\nAgain, I sincerely apologise for this experience and appreciate your patience as we work to make it right.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-inquiry-001",
+      "category": "inquiry",
+      "email_body": "Does your platform support integration with Salesforce? We are a mid-sized business evaluating tools for our sales team.",
+      "reply": "Hi,\n\nThank you for your interest in our platform and for considering us for your sales team.\n\nRegarding Salesforce integration — our platform does support connectivity with a range of third-party tools. I'd recommend speaking with our solutions team who can walk you through our current integration capabilities in detail and confirm compatibility with your specific Salesforce setup.\n\nI can arrange a brief call or send over our integration documentation — whichever is more convenient for you. Please let us know your preferred option and we will be happy to assist.\n\nThank you again for reaching out, and we look forward to helping you find the right fit for your team.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-inquiry-002",
+      "category": "inquiry",
+      "email_body": "What is your data retention policy? We operate in the EU and need to confirm GDPR compliance before proceeding.",
+      "reply": "Hi,\n\nThank you for your question and for conducting thorough due diligence before onboarding.\n\nData privacy and compliance are top priorities for us. Regarding GDPR compliance and data retention, I recommend connecting with our Data Privacy team who can provide our full Data Processing Agreement (DPA) and answer your specific compliance questions accurately.\n\nI will arrange for the relevant documentation to be sent to you, and our team will be in touch within 2 business days to discuss your requirements in detail.\n\nThank you for your patience and for considering our platform.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-refund-001",
+      "category": "refund",
+      "email_body": "I would like to request a refund for my last order. I placed the order 5 days ago but I no longer need the product as my project was cancelled.",
+      "reply": "Hi,\n\nThank you for reaching out. I'm sorry to hear about your project being cancelled.\n\nI can see you placed your order 5 days ago. Our team will review your refund request in accordance with our refund policy. Once the review is complete, you will be notified of the outcome and the applicable next steps.\n\nPlease allow 3-5 business days for the review to be completed. If approved, the refund will be processed to your original payment method.\n\nThank you for your understanding, and please let us know if you have any other questions.\n\nBest regards,\nCustomer Support Team"
+    },
+    {
+      "id": "fs-refund-002",
+      "category": "refund",
+      "email_body": "I returned the item last month and tracked that it was delivered to your warehouse on the 3rd. I still haven't received my refund. It has been over 30 days.",
+      "reply": "Hi,\n\nThank you for following up, and I sincerely apologise for the delay in processing your refund.\n\nA 30-day wait after confirmed delivery of your return is not the experience we aim to provide. I am escalating this to our returns processing team as a priority case. They will investigate the status of your return and ensure the refund is processed without further delay.\n\nYou can expect an update from us within 2 business days. Once processed, the refund will appear in your account within 5-7 business days depending on your bank.\n\nWe appreciate your patience and sincerely apologise for the inconvenience.\n\nBest regards,\nCustomer Support Team"
+    }
+  ]
+}
