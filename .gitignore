@@ -9,6 +9,9 @@
 *.secret
 *.key
 secrets/
+.ai-stack.json
+DESIGN.md
+PLAN.md
 
 # ── Python ────────────────────────────────────────────────────
 __pycache__/
